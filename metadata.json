@@ -1,0 +1,6 @@
+{
+  "name": "HLM",
+  "description": "HLM — Professional, simple offline business manager for tracking product stock, daily sales, pending orders, payment reminders, and downline team work with multi-language support and backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
